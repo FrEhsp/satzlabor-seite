@@ -1,0 +1,114 @@
+{
+ "checked": "2026-09-06",
+ "components": [
+  {
+   "name": "german-nouns: Nomen und Flexion",
+   "attribution": "gambolputty und Mitwirkende; Mitwirkende des deutschsprachigen Wiktionary",
+   "license": "CC BY-SA 4.0",
+   "source": "https://github.com/gambolputty/german-nouns",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": "Nomen und Kasusformen ausgewählt, unvollständige Tabellen verworfen; Pluralia tantum ergänzt; indiziert und komprimiert. Keine Python-Bibliothek zur Laufzeit.",
+   "file": "CC-BY-SA-4.0.txt"
+  },
+  {
+   "name": "RosaeNLG: german-verbs-dict 3.4.0 und german-dict-helper 4.3.0",
+   "attribution": "Ludan Stoecklé / RosaeNLG; german-pos-dict / LanguageTool; Morphy / Wolfgang Lezius; korrekturen.de/flexion",
+   "license": "CC BY-SA 4.0 (Wörterbuchdaten)",
+   "source": "https://github.com/RosaeNLG/rosaenlg",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": "JSON-Wörterbuchdaten nach verwendeten Feldern reduziert, mit weiteren Daten kombiniert, indiziert und komprimiert. Der Apache-lizenzierte Bibliothekscode wird nicht mitgeliefert; genutzt werden die ausdrücklich CC-BY-SA-lizenzierten Daten.",
+   "file": "german-pos-dict-LICENSE.txt"
+  },
+  {
+   "name": "Wiktionary-Auszüge über Wiktextract / Kaikki.org",
+   "attribution": "Mitwirkende des deutschen und englischen Wiktionary; Wiktextract / Kaikki.org, Tatu Ylonen und Mitwirkende",
+   "license": "CC BY-SA 4.0",
+   "source": "https://kaikki.org/dewiktionary/rawdata.html",
+   "additionalSource": "https://kaikki.org/dictionary/German/",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": "Deutsche Wortformen, gekürzte Bedeutungen und Grammatikmerkmale ausgewählt; Beispiele, Audiodateien und Übersetzungen ausgeschlossen. Indiziert, zusammengeführt und komprimiert. Grundbestand enthält nur vollständig lesbare Einträge aus teils unvollständigen lokalen Auszügen; zusätzliche Wortartenpakete sind vollständig eingelesen.",
+   "file": "CC-BY-SA-4.0.txt"
+  },
+  {
+   "name": "fflate 0.8.2",
+   "attribution": "Copyright (c) 2023 Arjun Barrett",
+   "license": "MIT",
+   "source": "https://github.com/101arrowz/fflate",
+   "licenseUrl": "https://github.com/101arrowz/fflate/blob/master/LICENSE",
+   "changes": "Unveränderte UMD-Bibliothek in die HTML-Datei eingebettet.",
+   "file": "fflate-MIT.txt"
+  },
+  {
+   "name": "Universal Dependencies: UD_German-GSD und UD_German-HDT (nur Training der Rangfolge)",
+   "attribution": "UD_German-GSD: Google/Universal Dependencies-Mitwirkende; UD_German-HDT: Hamburg Dependency Treebank, Universität Hamburg, und UD-Mitwirkende",
+   "license": "CC BY-SA 4.0 (Annotation); HDT-Text laut LICENSE.txt für akademische Nutzung",
+   "source": "https://github.com/UniversalDependencies/UD_German-GSD , https://github.com/UniversalDependencies/UD_German-HDT",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": "Die Baumbanken sind NICHT in der Seite enthalten. Aus ihnen wurden flache Satzglied-Sollwerte abgeleitet (tests/ud/ud2flach.mjs), mit denen die Gewichte der gelernten Rangfolge (RANKER_WEIGHTS) trainiert wurden. Seit 0.9.15 mit allen umwandelbaren Sätzen beider Baumbanken (GSD 6 008, HDT 57 746; Prüfsummen in tests/ud/SHA256SUMS.txt). Kein Satz und keine Annotation ist in der Seite eingebettet.",
+   "file": "CC-BY-SA-4.0.txt"
+  },
+  {
+   "name": "igerman98 / de_DE_frami: Hunspell-Wörterbuch",
+   "attribution": "Björn Jacke, Franz Michael Baumann",
+   "license": "GPL-2.0 oder GPL-3.0",
+   "source": "https://www.j3e.de/ispell/igerman98/",
+   "changes": "Alle Wortformen und Zusammensetzungsteile aus .dic/.aff erzeugt, um Jugend- und Alltagswörter ergänzt, vorn-komprimiert in rechtschreibung.js.",
+   "file": "igerman98-GPL-2.txt"
+  }
+ ],
+ "additionalWordClassDownloads": [
+  {
+   "pos": "adv",
+   "url": "https://kaikki.org/dictionary/German/pos-adv/kaikki.org-dictionary-German-by-pos-adv.jsonl",
+   "sha256": "ec6653731adad5b4223ac1e0e0165d20cc04d256feee7885c484e93d986bfde0",
+   "bytes": 5298785,
+   "records": 2431,
+   "added": 1786
+  },
+  {
+   "pos": "prep",
+   "url": "https://kaikki.org/dictionary/German/pos-prep/kaikki.org-dictionary-German-by-pos-prep.jsonl",
+   "sha256": "43bd42b485e3f876ad24a69368f6b53abfcec325815529a86985e2cc598e8044",
+   "bytes": 520279,
+   "records": 189,
+   "added": 69
+  },
+  {
+   "pos": "conj",
+   "url": "https://kaikki.org/dictionary/German/pos-conj/kaikki.org-dictionary-German-by-pos-conj.jsonl",
+   "sha256": "f4ad69b2b7edd138b73623ca64fc934cd8de8f3359ed082a9dfe498e4d329501",
+   "bytes": 252249,
+   "records": 116,
+   "added": 27
+  },
+  {
+   "pos": "pron",
+   "url": "https://kaikki.org/dictionary/German/pos-pron/kaikki.org-dictionary-German-by-pos-pron.jsonl",
+   "sha256": "ec9ff05f14e38208a87aba0381078d3490ec0086ff2148d6bb33ad23b78e8c2e",
+   "bytes": 900759,
+   "records": 374,
+   "added": 100
+  },
+  {
+   "pos": "particle",
+   "url": "https://kaikki.org/dictionary/German/pos-particle/kaikki.org-dictionary-German-by-pos-particle.jsonl",
+   "sha256": "948dddae10052f3c493cd5ae9b1629b711b050ebfed4d7f041833919dc92aeea",
+   "bytes": 57499,
+   "records": 19,
+   "added": 6
+  },
+  {
+   "pos": "num",
+   "url": "https://kaikki.org/dictionary/German/pos-num/kaikki.org-dictionary-German-by-pos-num.jsonl",
+   "sha256": "8cf09cd26985c1b9b7d59f6b7117a6cb08aa0556da504c9d82c7fb97884a2480",
+   "bytes": 1737407,
+   "records": 434,
+   "added": 167
+  }
+ ],
+ "dataAdaptationLicense": "Die bearbeitete und kombinierte Wörterbuchdatenbank des Satzlabors einschließlich der neu hinzugefügten Datenbankanteile wird unter CC BY-SA 4.0 weitergegeben. Diese Angabe erteilt keine pauschale Lizenz für den ursprünglichen Anwendungscode oder Eingaben der Nutzer.",
+ "noEndorsement": "Die Quellenherausgeber unterstützen oder prüfen dieses Satzlabor nicht. Es gibt keine Genauigkeitsgarantie für die Wörterbuchdaten.",
+ "worksheets": "Übungssammlungen und ihre Lösungen wurden ausschließlich zur Prüfung verwendet. PDF-Dateien, Aufgabenserien und Lösungsschlüssel werden nicht in der Anwendung oder im Webspace-Paket weitergegeben.",
+ "redistribution": "Bei eigener Veröffentlichung die in der HTML-Datei enthaltenen Quellen-, Änderungs- und Lizenzhinweise sowie die mitgelieferten Lizenztexte erhalten. Die bearbeitete Datenbank darf unter CC BY-SA 4.0 weitergegeben und verändert werden; keine zusätzlichen technischen oder rechtlichen Einschränkungen für diese Daten auferlegen.",
+ "attributionLinks": "Zu Wiktionary-Stichwörtern führt die Quellenansicht auf die jeweilige Originalseite, deren Versionsgeschichte die Mitwirkenden nennt. Für die aus Morphy abgeleiteten Daten gelten die mitgelieferten ursprünglichen Namenshinweise."
+}
